@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJA LUCK Version 2</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f6f6f6;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 15px;
+    background:#ffe9e9;
+    color:#b30000;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* BANNER */
+.banner{
+    margin:10px;
+    padding:18px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#000000,#ff2e2e);
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.banner h3{
+    margin:0;
+    font-size:16px;
+}
+
+.banner p{
+    margin:5px 0;
+    font-size:12px;
+}
+
+.banner .price{
+    font-size:30px;
+    color:#ffd700;
+    font-weight:bold;
+}
+
+/* NOTICE */
+.notice{
+    margin:10px;
+    padding:10px;
+    border-radius:20px;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    gap:10px;
+    padding:10px;
+}
+
+.menu div{
+    flex:1;
+    padding:12px;
+    border-radius:15px;
+    text-align:center;
+    background:white;
+}
+
+.menu .active{
+    background:linear-gradient(135deg,#7b5cff,#9f7bff);
+    color:white;
+}
+
+/* LOTTERY */
+.games{
+    display:flex;
+    gap:10px;
+    padding:10px;
+    overflow:auto;
+}
+
+.card{
+    min-width:130px;
+    border-radius:18px;
+    padding:15px;
+    color:white;
+    font-weight:bold;
+}
+
+.red{background:#ff4d4d;}
+.orange{background:#ff944d;}
+.green{background:#33cc99;}
+.pink{background:#ff66cc;}
+
+/* POPUP */
+.popup{
+    position:absolute;
+    right:15px;
+    top:260px;
+    background:#4b2cff;
+    color:white;
+    padding:10px;
+    border-radius:10px;
+    font-size:12px;
+}
+
+/* MINI GAMES */
+.mini-title{
+    padding-left:12px;
+    font-weight:bold;
+}
+
+.mini{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    padding:10px;
+}
+
+.mini div{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* FLOAT BTN */
+.float{
+    position:fixed;
+    right:18px;
+    bottom:80px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:22px;
+}
+
+/* NAVBAR */
+.nav{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    padding:10px 0;
+    border-top:1px solid #ddd;
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <div>💡 RAJA LUCK V2</div>
+    <div>🔔</div>
+</div>
+
+<!-- BANNER -->
+<div class="banner">
+    <h3>DEPOSIT BONUS</h3>
+    <p>Earn bonuses through deposits</p>
+    <div class="price">₹9,999</div>
+</div>
+
+<!-- NOTICE -->
+<div class="notice">
+    <span>Welcome your participation</span>
+    <span>more ></span>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+    <div class="active">Lobby</div>
+    <div>Mini Games</div>
+    <div>Popular</div>
+</div>
+
+<!-- GAMES -->
+<div class="games">
+    <div class="card red">Win Go</div>
+    <div class="card orange">K3</div>
+    <div class="card green">5D</div>
+    <div class="card pink">TRX Win</div>
+</div>
+
+<!-- POPUP -->
+<div class="popup">
+Cannot enter the game?<br>
+Click Reload and try again
+</div>
+
+<!-- MINI -->
+<div class="mini-title">Mini Games</div>
+
+<div class="mini">
+    <div>Aviator</div>
+    <div>Cricket</div>
+    <div>Chicken</div>
+</div>
+
+<!-- FLOAT -->
+<div class="float">≡</div>
+
+<!-- NAV -->
+<div class="nav">
+    <div>Home</div>
+    <div>Activity</div>
+    <div>Money</div>
+    <div>My</div>
+</div>
+
+</body>
+</html>
